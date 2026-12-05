@@ -124,7 +124,7 @@
     "http-proxy": ">=1.18.1"
   },
   "overrides": {
-    "log4js": "6.4.0",
+    "log4js": "6.9.1",
     "devcert": "1.2.1",
     "jpeg-js": "0.4.4",
     "moment": "2.29.4",
